@@ -8,7 +8,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-BASE_DIR = Path("/home/jesse/src/openroot-thesis/code/python")
+BASE_DIR = Path(__file__).resolve().parent
 SCHEMA = {
     "cool_w":  "cooling_power_w",
     "ach":     "air_changes_per_hour",
