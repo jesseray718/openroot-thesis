@@ -9,7 +9,7 @@ import json
 import sys
 from pathlib import Path
 
-BASE_DIR = Path("/home/jesse/src/openroot-thesis/code/python")
+BASE_DIR = Path(__file__).resolve().parent
 
 # Known fingerprints from validated console output: hour 7 baseline.
 SIGNATURES = {"cool_w": 2439.8, "ach": 14.61, "stirl_w": 80.3, "t_int": 26.81}

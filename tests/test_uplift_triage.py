@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "code" / "python"
-EXPECTED_PRIORITY_PREFIX = [8, 16, 9, 15, 7, 17]
+EXPECTED_PRIORITY_PREFIX = [12, 11, 13, 10, 14, 9]
 
 
 def run_triage(script_name: str) -> dict:

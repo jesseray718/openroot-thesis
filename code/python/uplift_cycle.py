@@ -12,7 +12,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-BASE_DIR = Path("/home/jesse/src/openroot-thesis/code/python")
+BASE_DIR = Path(__file__).resolve().parent
 UPLIFT_SCRIPT = BASE_DIR / "uplift_weak_nodes.py"
 COMFORT_MAX_C = 27.0
 N_TARGETS = 6
